@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureVault - Smart Password Storage</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="password-manager.png" type="image/x-icon">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">🔐 SecureVault</div>
+        <ul>
+            <li>Dashboard</li>
+            <li>Guide</li>
+            <li>Support</li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Welcome to SecureVault</h1>
+        <p>
+            Your online world is full of accounts and passwords — and remembering them all is a challenge.
+            SecureVault keeps them safe, organized, and ready whenever you need them.
+            Your security is our priority.
+        </p>
+
+        <h2>Saved Passwords <span id="alert">(Copied!)</span></h2>
+        <table>
+            <tr>
+                <th>Website</th>
+                <th>Username</th>
+                <th>Password</th>
+                <th>Delete</th>
+            </tr>
+        </table>
+
+        <h2>Store a New Password</h2>
+        <form>
+            <label for="website">Website / App Name:</label>
+            <input type="text" id="website" name="website" placeholder="e.g., Facebook" required>
+            <br><br>
+
+            <label for="username">Login / Email:</label>
+            <input type="text" id="username" name="username" placeholder="e.g., user@example.com" required>
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter password" required>
+            <br>
+
+            <button class="btn" type="submit">Save Password</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
